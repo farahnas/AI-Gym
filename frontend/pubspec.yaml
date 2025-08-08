@@ -1,0 +1,25 @@
+name: flutter_ai_trainer
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5+5     # 📷 Live camera preview
+  path: ^1.8.3
+  http: ^0.13.6         # 🌐 To send frames to backend
+  path_provider: ^2.1.2 # 📁 (Optional, for file operations if needed)
+  mime: ^1.0.4          # 📦 Required for media types
+  http_parser: ^4.0.2   # 🧠 Used in MultipartFile contentType
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

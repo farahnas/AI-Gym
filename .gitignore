@@ -1,0 +1,71 @@
+# =======================
+# Python (Backend)
+# =======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# =======================
+# Flutter / Dart (Frontend)
+# =======================
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+Generated.xcconfig
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+ios/build/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+
+# Web
+web/.dart_tool/
+web/build/
+
+# =======================
+# General
+# =======================
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# =======================
+# Matplotlib / Cache
+# =======================
+*.png
+*.jpg
+*.jpeg
+*.svg
