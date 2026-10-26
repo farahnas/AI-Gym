@@ -32,8 +32,8 @@ Currently, the app supports three exercises — **Squats**, **Bicep Curls**, and
 ### 🔹 Backend Setup
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
-cd backend
+git clone https://github.com/farahnas/AI-Gym.git
+cd AI-Gym/backend
 
 # 2. Create a virtual environment
 python -m venv venv
